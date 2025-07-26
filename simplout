@@ -1,0 +1,43 @@
+on June 6
+
+kjv10.txt
+
+the        64088
+of         34697
+and        51349
+total time = 8.432
+
+kjvdup
+
+the        128176
+of         69394
+and        102698
+total time = 15.811
+
+kjvtrip
+
+the        192264
+of         104091
+and        154047
+total time = 24.909
+
+---
+twain
+
+the           96
+a             86
+and          157
+to            51
+he            96
+was           51
+total time = 0.047
+
+-- twain10.txt
+
+the          960
+a            860
+and         1570
+to           510
+he           960
+was          510
+total time = 0.123
