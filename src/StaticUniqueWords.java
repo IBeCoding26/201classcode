@@ -10,8 +10,8 @@ public class StaticUniqueWords {
 
             while (s.hasNext()) {
             wcount += 1;
-            String word = s.next();
-            set.add(word); set.add(word); set.add(word);
+            String word = s.next().toLowerCase();
+            set.add(word);
         }
         double end = System.nanoTime();
         double time = (end-start)/1e9;
