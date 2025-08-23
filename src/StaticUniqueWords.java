@@ -3,22 +3,21 @@ import java.io.*;
 
 public class StaticUniqueWords {
     public static void main(String[] args) throws Exception {
-        Scanner s = new Scanner(new File("/Users/ola/data/kjv10.txt"));
-        HashSet<String> set = new HashSet<>();
+        Scanner s = new Scanner(new File("data/twain5.txt"));
+        ArrayList<String> list = new ArrayList<>();
         int wcount = 0;
         double start = System.nanoTime();
-
-            while (s.hasNext()) {
-            wcount += 1;
+        while (s.hasNext()) {
             String word = s.next().toLowerCase();
-            set.add(word);
+            wcount += 1;
+            if (! list.contains(word)) {
+                list.add(word);
+            }
         }
         double end = System.nanoTime();
         double time = (end-start)/1e9;
-        System.out.printf("total #: %d, unique #: %d\n",
-                          wcount, set.size());
+        System.out.printf("unique #: %d, total #: %d\n",list.size(),wcount);
         System.out.printf("time: %2.3g\n", time);
         s.close();
     }
 }
-
