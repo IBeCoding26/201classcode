@@ -18,7 +18,7 @@ public class SimpleWordCounter {
         ArrayList<String> words = new ArrayList<>();
         ArrayList<Integer> counts = new ArrayList<>();
 
-        String fname = "data/littlebrother.txt";
+        String fname = "data/smallfile.txt";
         Scanner scan = new Scanner(new File(fname));
         int maxCount = 0;
         while (scan.hasNext()) {
